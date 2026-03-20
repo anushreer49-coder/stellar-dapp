@@ -2,6 +2,10 @@
 # stellar-dapp
 https://stellar.expert/explorer/testnet/contract/CDTX3DJ3HF7FUVDRFBHNVD74JTU5OTEXM554BCTZFLKWTEJ2WHVM2NBL
 
+
+
+<img width="1852" height="946" alt="image" src="https://github.com/user-attachments/assets/9faec6a5-e8c7-40e4-a986-1e07c84d8ac0" />
+
 # 📡 Decentralized Messaging on Stellar (Soroban)
 
 ## 🚀 Project Description
